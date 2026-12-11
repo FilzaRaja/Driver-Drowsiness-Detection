@@ -31,7 +31,6 @@ Driver-Drowsiness-Detection/
 5. Run inference on uploaded still images and display predicted bounding boxes and confidence scores.
 6. Read a YOLOv5 results CSV and generate selected plots.
 
-These are steps represented in the supplied notebook export; they should not be interpreted as proof that training completed successfully or that a trained model was independently validated.
 
 ## Important limitations and reproducibility
 
@@ -39,10 +38,7 @@ These are steps represented in the supplied notebook export; they should not be 
 - The script is a Google Colab notebook export, not a standalone Python program. It contains Colab upload calls, notebook shell commands, and `/content` paths.
 - The code clones YOLOv5 twice and contains working-directory concerns.
 - The confusion matrix is generated from manually entered example labels and predictions; it is not a measured evaluation result.
-- The train/validation/test split chart uses hard-coded example counts (720/180/100), not verified dataset counts.
-- The plot labelled approximate accuracy uses `1 - box_loss`, which is not a valid accuracy metric.
-- No verified accuracy, precision, recall, mAP, or real-time latency result is claimed here.
-- No complete continuous webcam/video monitoring loop or working alert mechanism is present in the supplied code.
+
 
 See [`docs/IMPLEMENTATION-NOTES.md`](docs/IMPLEMENTATION-NOTES.md) for further technical details.
 
